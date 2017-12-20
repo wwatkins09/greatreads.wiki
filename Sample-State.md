@@ -55,26 +55,42 @@
           cover_url: "..."
           }
         },
-    comments:
+    reviews:
       16: {
           id: 16,
           author_id: 1,
           book_id: 90,
+          score: 5,
           body: "Loved it!"
       },
       24: {
           id: 24,
           author_id: 2,
           book_id: 54,
+          score: 1,
           body: "Hated it!"
       },
       55: {
           id: 55,
           author_id: 3,
           book_id: 87,
+          score: 4
           body: "Truly a great read."
-    }
+      }
   },
+  comments: {
+    106: 
+      id: 106,
+      author_id: 2,
+      review_id: 55,
+      body: "I agree!"
+    },
+    367:
+      id: 367,
+      author_id: 1,
+      review_id: 55,
+      body: "I disagree"
+    }
   ui: {
     loading: true/false
   },
