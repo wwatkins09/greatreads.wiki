@@ -1,1 +1,1 @@
-![Wireframes](https://imgur.com/a/xupCn)
+[Wireframes](https://imgur.com/a/xupCn)
