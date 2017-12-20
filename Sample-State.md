@@ -40,19 +40,22 @@
           id: 54,
           bookshelf_id: 23,
           title: "The Wasteland"
-          cover_url: "..."
+          cover_url: "...",
+          average_score: 4.9
           },
       87: {
           id: 87,
           bookshelf_id: 27,
           title: "Kafka on the Shore",
-          cover_url: "..."
+          cover_url: "...",
+          average_score: 3.5
           },
       90: {
           id: 90,
           bookshelf_id: 32,
           title: "Their Eyes Were Watching God",
-          cover_url: "..."
+          cover_url: "...",
+          average_score: 4.8
           }
         },
     reviews:
