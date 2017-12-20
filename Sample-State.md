@@ -39,7 +39,8 @@
       54: {
           id: 54,
           bookshelf_id: 23,
-          title: "The Wasteland"
+          title: "The Wasteland",
+          year: 1922,
           cover_url: "...",
           average_score: 4.9
           },
@@ -47,6 +48,7 @@
           id: 87,
           bookshelf_id: 27,
           title: "Kafka on the Shore",
+          year: 2002,
           cover_url: "...",
           average_score: 3.5
           },
@@ -54,6 +56,7 @@
           id: 90,
           bookshelf_id: 32,
           title: "Their Eyes Were Watching God",
+          year: 1937,
           cover_url: "...",
           average_score: 4.8
           }
