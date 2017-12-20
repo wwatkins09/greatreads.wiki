@@ -1,6 +1,6 @@
 Welcome to the greatreads wiki!
 
-[MVP]( https://github.com/wwatkins09/greatreads/wiki/MVP-List)
+[MVP List]( https://github.com/wwatkins09/greatreads/wiki/MVP-List)
 
 [Component Hierarchy](https://github.com/wwatkins09/greatreads/wiki/Component-Hierarchy)
 
