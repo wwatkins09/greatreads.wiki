@@ -1,24 +1,24 @@
-### General
+## General
 * NavBar
 * MainPage
 * Footer
 
-### Session Form
+## Session Form
 * SessionFormContainer
-* * SessionForm
+  * SessionForm
 
-### Bookshelf
+## Bookshelf
 BookIndexContainer
 * BookIndex
-* * BookIndexItem
+  * BookIndexItem
 
-### Book Show Page
+## Book Show Page
 BookShowContainer
 * BookShow
 * ReadStatus
 
-ReviewContainer
+### ReviewContainer
 * Review
-* * Comment and Like buttons
-* * Comments Container
-* * * Comment
+  * Comment and Like buttons
+  * Comments Container
+    * Comment
