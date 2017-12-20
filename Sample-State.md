@@ -18,86 +18,88 @@
         image_url: "..."
       }
     },
-  bookshelves: {
-    23: {
-        id: 23,
-        user_id: 1,
-        name: "My library"
+    bookshelves: {
+      23: {
+          id: 23,
+          user_id: 1,
+          name: "My library"
+          },
+      27: {
+          id: 27,
+          user_id: 2,
+          name: "To read"
+          },
+      32: {
+          id: 32,
+          user_id: 3,
+          name: "Books I've written"
+          }
         },
-    27: {
-        id: 27,
-        user_id: 2,
-        name: "To read"
+    books: {
+      54: {
+          id: 54,
+          bookshelf_id: 23,
+          title: "The Wasteland"
+          cover_url: "..."
+          },
+      87: {
+          id: 87,
+          bookshelf_id: 27,
+          title: "Kafka on the Shore",
+          cover_url: "..."
+          },
+      90: {
+          id: 90,
+          bookshelf_id: 32,
+          title: "Their Eyes Were Watching God",
+          cover_url: "..."
+          }
         },
-    32: {
-        id: 32,
-        user_id: 3,
-        name: "Books I've written"
-        }
+    reviews:
+      16: {
+          id: 16,
+          author_id: 1,
+          book_id: 90,
+          score: 5,
+          body: "Loved it!"
       },
-  books: {
-    54: {
-        id: 54,
-        bookshelf_id: 23,
-        title: "The Wasteland"
-        cover_url: "..."
-        },
-    87: {
-        id: 87,
-        bookshelf_id: 27,
-        title: "Kafka on the Shore",
-        cover_url: "..."
-        },
-    90: {
-        id: 90,
-        bookshelf_id: 32,
-        title: "Their Eyes Were Watching God",
-        cover_url: "..."
-        }
+      24: {
+          id: 24,
+          author_id: 2,
+          book_id: 54,
+          score: 1,
+          body: "Hated it!"
       },
-  reviews:
-    16: {
-        id: 16,
-        author_id: 1,
-        book_id: 90,
-        score: 5,
-        body: "Loved it!"
+      55: {
+          id: 55,
+          author_id: 3,
+          book_id: 87,
+          score: 4
+          body: "Truly a great read."
+      }
     },
-    24: {
-        id: 24,
+    comments: {
+      106: 
+        id: 106,
         author_id: 2,
-        book_id: 54,
-        score: 1,
-        body: "Hated it!"
-    },
-    55: {
-        id: 55,
-        author_id: 3,
-        book_id: 87,
-        score: 4
-        body: "Truly a great read."
+        review_id: 55,
+        body: "I agree!"
+      },
+      367:
+        id: 367,
+        author_id: 1,
+        review_id: 55,
+        body: "I disagree"
+      }
     }
   },
-  comments: {
-    106: 
-      id: 106,
-      author_id: 2,
-      review_id: 55,
-      body: "I agree!"
-    },
-    367:
-      id: 367,
-      author_id: 1,
-      review_id: 55,
-      body: "I disagree"
-    }
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
     commentForm: ["Comment body cannot be blank"]
-  }
+  },
   session: {
     id: 57,
     username: "znHurston11"
