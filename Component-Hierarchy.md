@@ -4,8 +4,8 @@
 * Footer
 
 ### Session Form
-SessionFormContainer
-* SessionForm
+* SessionFormContainer
+* * SessionForm
 
 ### Bookshelf
 BookIndexContainer
