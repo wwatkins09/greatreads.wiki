@@ -101,6 +101,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    reviewForm: ["Review body cannot be blank"],
     commentForm: ["Comment body cannot be blank"]
   },
   session: {
