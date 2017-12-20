@@ -18,65 +18,65 @@
         image_url: "..."
       }
     },
-    bookshelves: {
-      23: {
-          id: 23,
-          user_id: 1,
-          name: "My library"
-          },
-      27: {
-          id: 27,
-          user_id: 2,
-          name: "To read"
-          },
-      32: {
-          id: 32,
-          user_id: 3,
-          name: "Books I've written"
-          }
+  bookshelves: {
+    23: {
+        id: 23,
+        user_id: 1,
+        name: "My library"
         },
-    books: {
-      54: {
-          id: 54,
-          bookshelf_id: 23,
-          title: "The Wasteland"
-          cover_url: "..."
-          },
-      87: {
-          id: 87,
-          bookshelf_id: 27,
-          title: "Kafka on the Shore",
-          cover_url: "..."
-          },
-      90: {
-          id: 90,
-          bookshelf_id: 32,
-          title: "Their Eyes Were Watching God",
-          cover_url: "..."
-          }
+    27: {
+        id: 27,
+        user_id: 2,
+        name: "To read"
         },
-    reviews:
-      16: {
-          id: 16,
-          author_id: 1,
-          book_id: 90,
-          score: 5,
-          body: "Loved it!"
+    32: {
+        id: 32,
+        user_id: 3,
+        name: "Books I've written"
+        }
       },
-      24: {
-          id: 24,
-          author_id: 2,
-          book_id: 54,
-          score: 1,
-          body: "Hated it!"
+  books: {
+    54: {
+        id: 54,
+        bookshelf_id: 23,
+        title: "The Wasteland"
+        cover_url: "..."
+        },
+    87: {
+        id: 87,
+        bookshelf_id: 27,
+        title: "Kafka on the Shore",
+        cover_url: "..."
+        },
+    90: {
+        id: 90,
+        bookshelf_id: 32,
+        title: "Their Eyes Were Watching God",
+        cover_url: "..."
+        }
       },
-      55: {
-          id: 55,
-          author_id: 3,
-          book_id: 87,
-          score: 4
-          body: "Truly a great read."
-      }
+  reviews:
+    16: {
+        id: 16,
+        author_id: 1,
+        book_id: 90,
+        score: 5,
+        body: "Loved it!"
+    },
+    24: {
+        id: 24,
+        author_id: 2,
+        book_id: 54,
+        score: 1,
+        body: "Hated it!"
+    },
+    55: {
+        id: 55,
+        author_id: 3,
+        book_id: 87,
+        score: 4
+        body: "Truly a great read."
+    }
   },
   comments: {
     106: 
