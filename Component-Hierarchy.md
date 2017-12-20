@@ -1,8 +1,7 @@
 ### General
-
-NavBar
-MainPage
-Footer
+* NavBar
+* MainPage
+* Footer
 
 ### Session Form
 SessionFormContainer
@@ -11,7 +10,7 @@ SessionFormContainer
 ### Bookshelf
 BookIndexContainer
 * BookIndex
-* BookIndexItem
+* * BookIndexItem
 
 ### Book Show Page
 BookShowContainer
@@ -20,4 +19,4 @@ BookShowContainer
 
 ReviewContainer
 * Review
-* Comment
+* * Comment
