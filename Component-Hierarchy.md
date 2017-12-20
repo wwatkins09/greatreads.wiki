@@ -19,4 +19,6 @@ BookShowContainer
 
 ReviewContainer
 * Review
-* * Comment
+* * Comment and Like buttons
+* * Comments Container
+* * * Comment
