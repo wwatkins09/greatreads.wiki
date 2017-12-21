@@ -22,17 +22,20 @@
       23: {
           id: 23,
           user_id: 1,
-          name: "My library"
+          name: "My library",
+          book_ids: [...]
           },
       27: {
           id: 27,
           user_id: 2,
-          name: "To read"
+          name: "To read",
+          book_ids: [...]
           },
       32: {
           id: 32,
           user_id: 3,
           name: "Books I've written"
+          book_ids: [...]
           }
         },
     books: {
@@ -42,7 +45,8 @@
           title: "The Wasteland",
           year: 1922,
           cover_url: "...",
-          average_score: 4.9
+          average_score: 4.9,
+          review_ids: [...]
           },
       87: {
           id: 87,
@@ -50,7 +54,8 @@
           title: "Kafka on the Shore",
           year: 2002,
           cover_url: "...",
-          average_score: 3.5
+          average_score: 3.5,
+          review_ids: [...]
           },
       90: {
           id: 90,
@@ -58,7 +63,8 @@
           title: "Their Eyes Were Watching God",
           year: 1937,
           cover_url: "...",
-          average_score: 4.8
+          average_score: 4.8,
+          review_ids: [...]
           }
         },
     reviews:
@@ -67,21 +73,24 @@
           author_id: 1,
           book_id: 90,
           score: 5,
-          body: "Loved it!"
+          body: "Loved it!",
+          comment_ids: [...]
       },
       24: {
           id: 24,
           author_id: 2,
           book_id: 54,
           score: 1,
-          body: "Hated it!"
+          body: "Hated it!",
+          comment_ids: [...]
       },
       55: {
           id: 55,
           author_id: 3,
           book_id: 87,
           score: 4
-          body: "Truly a great read."
+          body: "Truly a great read.",
+          comment_ids: [...]
       }
     },
     comments: {
