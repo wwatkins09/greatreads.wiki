@@ -1,17 +1,17 @@
 Frontend Routes:
 
-* /login
 * /signup
 * /users/:userId - User profile/homepage
 * /users/:userId/bookshelves - User's bookshelves
 * /books - Book index
-* /books/reviews - Book reviews
+* /books/:bookId - Book show page (with reviews)
 
 API Endpoints:
 
 * users
 
-  * POST /api/users - sign up
+  * GET /api/users/:id - User's home page
+  * POST /api/users - Sign up
 
 * bookshelves
 
@@ -33,5 +33,5 @@ API Endpoints:
 
 * comments
 
-  * POST /api/comments - Creates a comment
+  * POST /api/reviews/:id/comments - Creates a comment
   * DELETE /api/comments/:id - Removes a comment
