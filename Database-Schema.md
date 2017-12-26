@@ -18,6 +18,8 @@
 | `user_id` | integer | not null, foreign key, |
 | `name` | string | not null |
 
+* `user_id` references `users`
+
 ## `books`
 
 | column name | data types | details |
@@ -28,6 +30,8 @@
 | `year` | integer | not null |
 | `cover_url` | string | not null |
 | `average_score` | float | not null |
+
+`bookshelf_id` references `bookshelves`
 
 ## `reviews`
 
@@ -40,6 +44,7 @@
 | `body` | string | not null |
 
 * `author_id` references `users`
+* `book_id` references `books`
 
 ## `comments`
 
@@ -49,3 +54,6 @@
 | `author_id` | integer | not null, foreign key, indexed |
 | `comment_id` | integer | not null, foreign key, indexed |
 | `body` | string | not null |
+
+* `author_id` references `users`
+* `comment_id` references `comments`
