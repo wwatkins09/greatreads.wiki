@@ -53,8 +53,10 @@ All other components are rendered inside of `MainPage`
     * `ReviewFormContainer`
       * State: `users[:id]`, `books[:id]`, `reviews[:id]`
 
-### ReviewContainer
-* Review
-  * `Comment` and `Like` buttons
-  * `CommentsContainer`
-    * `Comment`
+## BooksSearch
+* `BookSearchIndexContainer` + `BookSearchIndex`
+  * Route: `/#/`
+  * State: `ui`
+  * Components:
+    * `BookSearchIndexItem`
+    * State: none (made with separate ajax request)
