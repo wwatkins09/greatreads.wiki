@@ -30,10 +30,17 @@
   * Route: `/#/bookshelf/:bookshelfId`
   * State: `bookshelves[:id]`, `users[:id]`, `books`
 
-## Book Show Page
-`BookShowContainer`
-* `BookShow`
-* `ReadStatus`
+## Books
+* `BookIndexContainer` + `BookIndex`
+  * Route: `/#/books`
+  * State: `books`
+  * Components:
+    * `BookIndexItem`
+      * State: `books[:id]`
+
+* `BookShowContainer` + `BookShow`
+  * Route: `/#/books/:bookId`
+  * State: `books[:id]`
 
 ### ReviewContainer
 * Review
