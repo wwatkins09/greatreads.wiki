@@ -6,8 +6,12 @@
 ## API Endpoints:
 
 ### `users`
-  * `GET /api/users/:id` - User's home page
-  * `POST /api/users` - Sign up
+* `GET /api/users/:id` - User's home page
+* `POST /api/users` - Sign up
+
+### `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
 `bookshelves`
 
