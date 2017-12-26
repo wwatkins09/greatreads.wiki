@@ -48,6 +48,8 @@ All other components are rendered inside of `MainPage`
   * Route: `/#/books/:bookId`
   * State: `books[:id]`
   * Components:
+    * `ReviewIndexContainer` + `ReviewIndex`
+      * State: `users[:id]`, `books[:id]`, `reviews[:id]`
     * `ReviewFormContainer`
       * State: `users[:id]`, `books[:id]`, `reviews[:id]`
 
