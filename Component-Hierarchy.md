@@ -26,6 +26,10 @@
     * `BookshelfIndexItem`
       * State: `users[:id]`, `bookshelves[:id]`, `books`
 
+* `BookshelfShowContainer` + `BookshelfShow`
+  * Route: `/#/bookshelf/:bookshelfId`
+  * State: `bookshelves[:id]`, `users[:id]`, `books`
+
 ## Book Show Page
 `BookShowContainer`
 * `BookShow`
