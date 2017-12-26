@@ -30,12 +30,13 @@ average_score     float         not null
 
 **reviews**
 
-column name       data types    details
-id                integer       not null, primary key
-author_id         integer       not null, foreign key, indexed
-book_id           integer       not null, foreign key, indexed
-score             integer       not null
-body              string        not null
+| column name | data types | details |
+| ----------- | ---------- | ------- |
+| id | integer | not null, primary key |
+| author_id | integer | not null, foreign key, indexed |
+| book_id | integer | not null, foreign key, indexed |
+| score | integer | not null |
+| body | string | not null |
 
 **comments**
 
