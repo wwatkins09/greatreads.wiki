@@ -14,36 +14,36 @@
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key, |
-| name | string | not null |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, foreign key, |
+| `name` | string | not null |
 
 ## `books`
 
 | column name | data types | details |
 | ----------- | ---------- | ------- |
-| id | integer | not null, primary key |
-| bookshelf_id | integer | not null, foreign key, indexed |
-| title | string | not null |
-| year | integer | not null |
-| cover_url | string | not null |
-| average_score | float | not null |
+| `id` | integer | not null, primary key |
+| `bookshelf_id` | integer | not null, foreign key, indexed |
+| `title` | string | not null |
+| `year` | integer | not null |
+| `cover_url` | string | not null |
+| `average_score` | float | not null |
 
 ## `reviews`
 
 | column name | data types | details |
 | ----------- | ---------- | ------- |
-| id | integer | not null, primary key |
-| author_id | integer | not null, foreign key, indexed |
-| book_id | integer | not null, foreign key, indexed |
-| score | integer | not null |
-| body | string | not null |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, foreign key, indexed |
+| `book_id` | integer | not null, foreign key, indexed |
+| `score` | integer | not null |
+| `body` | string | not null |
 
 ## `comments`
 
 | column name | data types | details |
 | ----------- | ---------- | ------- |
-| id | integer | not null, primary key |
-| author_id | integer | not null, foreign key, indexed |
-| comment_id | integer | not null, foreign key, indexed |
-| body | string | not null |
+| `id` | integer | not null, primary key |
+| `author_id` | integer | not null, foreign key, indexed |
+| `comment_id` | integer | not null, foreign key, indexed |
+| `body` | string | not null |
