@@ -1,7 +1,8 @@
-```
 **users**
 
-column name       data type     details
+|column name | data type | details
+------------ | --------- | -------
+  
 id                integer       not null, primary key
 username          string        not null, unique, indexed
 img_url           string        not null
