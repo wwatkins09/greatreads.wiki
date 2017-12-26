@@ -12,6 +12,7 @@
   * Components:
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
+
 All other components are rendered inside of `MainPage`
 
 ## Session Form
