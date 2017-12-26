@@ -14,8 +14,9 @@
       * State: `session`
 
 ## Session Form
-* `SessionFormContainer`
-  * `SessionForm`
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` and `/#/signup`
+  * State: `errors.login`
 
 ## Bookshelf
 `BookIndexContainer`
