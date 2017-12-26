@@ -1,9 +1,8 @@
 **users**
 
-|column name | data type | details
------------- | --------- | -------
-  
-id                integer       not null, primary key
+|column name | data type | details |
+------------ | --------- | ------- |
+| id         | integer   | not null, primary key |
 username          string        not null, unique, indexed
 img_url           string        not null
 password_digest   string        not null
