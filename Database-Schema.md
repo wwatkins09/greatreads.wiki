@@ -39,6 +39,8 @@
 | `score` | integer | not null |
 | `body` | string | not null |
 
+* `author_id` references `users`
+
 ## `comments`
 
 | column name | data types | details |
