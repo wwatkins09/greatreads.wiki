@@ -14,9 +14,9 @@
 
 | column name | data type | details |
  -------------  ---------   -------
-id                integer       not null, primary key
-user_id           integer       not null, foreign key, indexed
-name              string        not null
+| id | integer | not null, primary key
+user_id | integer | not null, foreign key, indexed
+name | string | not null
 
 **books**
 
