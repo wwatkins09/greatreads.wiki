@@ -41,8 +41,9 @@
 
 **comments**
 
-column name       data types    details
-id                integer       not null, primary key
-author_id         integer       not null, foreign key, indexed
-comment_id        integer       not null, foreign key, indexed
-body              string        not null
+| column name | data types | details |
+| ----------- | ---------- | ------- |
+| id | integer | not null, primary key |
+| author_id | integer | not null, foreign key, indexed |
+| comment_id | integer | not null, foreign key, indexed |
+| body | string | not null |
