@@ -1,3 +1,5 @@
+Greatreads, a Goodreads clone, is a social cataloging application which allows users to publicly track books they have read, are currently reading, or plan to read in the future, as well as review them and group them into "bookshelves".
+
 # MVP List
 
 ### 1. New account creation, login, and guest/demo login
