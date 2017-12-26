@@ -5,6 +5,24 @@
 ### 3. Hosting on Heroku
 ### 4. Books
 * Users can view (index and show) and review books
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 ### 5. Bookshelves
+* Users can create, view, and edit bookshelves
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 ### 6. Reviews
+* Users can create and edit reviews
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 ### 7. Read Status (will read, have read, etc.)
+* Users can set and update read status of books
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
