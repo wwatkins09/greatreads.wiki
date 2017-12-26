@@ -29,8 +29,12 @@ All other components are rendered inside of `MainPage`
       * State: `users[:id]`, `bookshelves[:id]`, `books`
 
 * `BookshelfShowContainer` + `BookshelfShow`
-  * Route: `/#/bookshelf/:bookshelfId`
+  * Route: `/#/bookshelves/:bookshelfId`
   * State: `bookshelves[:id]`, `users[:id]`, `books`
+
+* `BookshelfFormContainer` + `BookshelfForm`
+  * Route: `/#/bookshelves/new`
+  * State: `errors.bookshelfForm`
 
 ## Books
 * `BookIndexContainer` + `BookIndex`
