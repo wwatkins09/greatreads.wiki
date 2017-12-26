@@ -1,3 +1,5 @@
+# React Component Hierarchy
+
 ## General
 * `NavBar`
 * `MainPage`
