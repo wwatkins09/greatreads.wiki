@@ -18,10 +18,13 @@
   * Route: `/#/login` and `/#/signup`
   * State: `errors.login`
 
-## Bookshelf
-`BookIndexContainer`
-* `BookIndex`
-  * `BookIndexItem`
+## Bookshelves
+* `BookshelfIndexContainer` + `BookshelfIndex`
+  * Route: `/#/bookshelves`
+  * State: `users[:id]`, `bookshelves`, `books`
+  * Components:
+    * `BookshelfIndexItem`
+      * State: `users[:id]`, `bookshelves[:id]`, `books`
 
 ## Book Show Page
 `BookShowContainer`
