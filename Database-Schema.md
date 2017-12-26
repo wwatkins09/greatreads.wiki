@@ -10,7 +10,7 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-**bookshelves**
+## `bookshelves`
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -18,7 +18,7 @@
 | user_id | integer | not null, foreign key, |
 | name | string | not null |
 
-**books**
+## `books`
 
 | column name | data types | details |
 | ----------- | ---------- | ------- |
@@ -29,7 +29,7 @@
 | cover_url | string | not null |
 | average_score | float | not null |
 
-**reviews**
+## `reviews`
 
 | column name | data types | details |
 | ----------- | ---------- | ------- |
@@ -39,7 +39,7 @@
 | score | integer | not null |
 | body | string | not null |
 
-**comments**
+## `comments`
 
 | column name | data types | details |
 | ----------- | ---------- | ------- |
