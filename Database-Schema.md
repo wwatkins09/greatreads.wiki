@@ -31,7 +31,7 @@
 | `cover_url` | string | not null |
 | `average_score` | float | not null |
 
-`bookshelf_id` references `bookshelves`
+* `bookshelf_id` references `bookshelves`
 
 ## `reviews`
 
