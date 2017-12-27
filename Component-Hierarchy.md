@@ -25,6 +25,7 @@ All other components are rendered inside of `MainPage`
   * `BookshelvesListContainer` + `BookshelvesList`
   * Components:
     * `BookshelvesListItem`
+  * `BookshelfFormContainer` + `BookshelfForm`
 
 ## Bookshelves
 
@@ -34,9 +35,6 @@ All other components are rendered inside of `MainPage`
     * `BooksListContainer`, `BooksList`
     * Components:
       * `BooksListItem`
-
-* `BookshelfFormContainer` + `BookshelfForm`
-  * Route: `/#/bookshelves/new`
 
 ## Books
 * `BookIndexContainer` + `BookIndex`
