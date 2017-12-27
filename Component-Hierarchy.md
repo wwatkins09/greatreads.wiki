@@ -22,14 +22,18 @@ All other components are rendered inside of `MainPage`
 * `UserShowContainer` + `UserShow`
 * Route: `/#/users/:userId`
 * Components: 
-  * `BookshelfIndexContainer` + `BookshelfIndex`
+  * `BookshelfListContainer` + `BookshelfList`
   * Components:
-    * `BookshelfIndexItem`
+    * `BookshelfListItem`
 
 ## Bookshelves
 
 * `BookshelfShowContainer` + `BookshelfShow`
   * Route: `/#/bookshelves/:bookshelfId`
+  * Components:
+    * `BooksListContainer`, `BooksList`
+    * Components:
+      * `BooksListItem`
 
 * `BookshelfFormContainer` + `BookshelfForm`
   * Route: `/#/bookshelves/new`
