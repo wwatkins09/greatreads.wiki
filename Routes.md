@@ -23,7 +23,7 @@
 ### `books`
 
 * `GET /api/books` - Returns all books
-* `GET /api/books/:id` - Returns a specific books
+* `GET /api/books/:id` - Returns a specific book
 
 ### `reviews`
 
