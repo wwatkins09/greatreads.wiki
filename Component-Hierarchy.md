@@ -10,14 +10,14 @@
 ## NavBar
 * `NavBar`
   * Components:
-    * `SessionButtonsContainer` + `SessionButtons`
+    * `SessionFormContainer` + `SessionForm` 
       * State: `session`
 
 All other components are rendered inside of `MainPage`
 
 ## Session Form
 * `SessionFormContainer` + `SessionForm`
-  * Route: `/#/login` and `/#/signup`
+  * Route: `/#/signup`
   * State: `errors.login`
 
 ## Bookshelves
