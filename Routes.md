@@ -41,6 +41,6 @@
 * `/signup`
 * `/users/:userId` - User profile/homepage
 * `/users/:userId/bookshelves` - User's bookshelves
-* `/users/:userId/bookshelves/:bookshelfId` - Bookshelf show page
+* `/bookshelves/:bookshelfId` - Bookshelf show page
 * `/books` - Book index
 * `/books/:bookId` - Book show page (with reviews)
