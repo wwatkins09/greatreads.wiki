@@ -22,9 +22,9 @@ All other components are rendered inside of `MainPage`
 * `UserShowContainer` + `UserShow`
 * Route: `/#/users/:userId`
 * Components: 
-  * `BookshelfListContainer` + `BookshelfList`
+  * `BookshelvesListContainer` + `BookshelvesList`
   * Components:
-    * `BookshelfListItem`
+    * `BookshelvesListItem`
 
 ## Bookshelves
 
@@ -47,5 +47,7 @@ All other components are rendered inside of `MainPage`
 * `BookShowContainer` + `BookShow`
   * Route: `/#/books/:bookId`
   * Components:
-    * `ReviewIndexContainer` + `ReviewIndex`
+    * `ReviewsListContainer` + `ReviewsList`
+    * Components:
+      * `ReviewsListItem`
     * `ReviewFormContainer`
