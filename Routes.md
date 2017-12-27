@@ -31,11 +31,6 @@
 * `PATCH /api/reviews/:id` - Updates a review
 * `DELETE /api/reviews/:id` - Removes a review
 
-### `comments`
-
-* `POST /api/reviews/:id/comments` - Creates a comment
-* `DELETE /api/comments/:id` - Removes a comment
-
 ## Frontend Routes:
 
 * `/signup`
