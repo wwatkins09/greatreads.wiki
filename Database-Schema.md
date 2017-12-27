@@ -45,7 +45,7 @@
 
 * `author_id` references `users`
 * `book_id` references `books`
-* index on `[:book_id, :user_id], unique: true`
+* index on `[:book_id, :author_id], unique: true`
 
 ## `comments`
 
