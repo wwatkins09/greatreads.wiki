@@ -39,8 +39,7 @@
 ## Frontend Routes:
 
 * `/signup`
-* `/users/:userId` - User profile/homepage
-* `/users/:userId/bookshelves` - User's bookshelves
+* `/users/:userId` - User profile/homepage (with bookshelves)
 * `/bookshelves/:bookshelfId` - Bookshelf show page
 * `/books` - Book index
 * `/books/:bookId` - Book show page (with reviews)
