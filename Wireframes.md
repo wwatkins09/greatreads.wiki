@@ -8,7 +8,7 @@
 
 ## Bookshelf Show / Book Index
 
-![Bookshelf Show Book Index](https://i.imgur.com/FmE6SwM.png)
+![Bookshelf Show Book Index](https://i.imgur.com/XkrMHT9.png)
 
 ## Book Show
 
