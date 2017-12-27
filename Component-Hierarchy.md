@@ -11,19 +11,22 @@
 * `NavBar`
   * Components:
     * `SessionFormContainer` + `SessionForm` 
-      * State: `session`, `errors.login`
 
 All other components are rendered inside of `MainPage`
 
 ## NewUser Form
 * `NewUserFormContainer` + `NewUserForm`
   * Route: `/#/signup`
-  * State: `errors.signup`
+
+## Users
+* `UserShowContainer` + `UserShow`
+* Route: `/#/users/:userId`
+* Components: 
+  * `BookshelfIndexContainer` + `BookshelfIndex`
 
 ## Bookshelves
 * `BookshelfIndexContainer` + `BookshelfIndex`
   * Route: `/#/bookshelves`
-  * State: `users[:id]`, `bookshelves`, `books`
   * Components:
     * `BookshelfIndexItem`
       * State: `users[:id]`, `bookshelves[:id]`, `books`
@@ -34,7 +37,6 @@ All other components are rendered inside of `MainPage`
 
 * `BookshelfFormContainer` + `BookshelfForm`
   * Route: `/#/bookshelves/new`
-  * State: `errors.bookshelfForm`
 
 ## Books
 * `BookIndexContainer` + `BookIndex`
@@ -42,16 +44,12 @@ All other components are rendered inside of `MainPage`
   * State: `books`
   * Components:
     * `BookIndexItem`
-      * State: `books[:id]`
 
 * `BookShowContainer` + `BookShow`
   * Route: `/#/books/:bookId`
-  * State: `books[:id]`
   * Components:
     * `ReviewIndexContainer` + `ReviewIndex`
-      * State: `users[:id]`, `books[:id]`, `reviews[:id]`
     * `ReviewFormContainer`
-      * State: `users[:id]`, `books[:id]`, `reviews[:id]`
 
 ## BooksSearch
 * `BookSearchIndexContainer` + `BookSearchIndex`
