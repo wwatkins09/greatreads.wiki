@@ -25,7 +25,7 @@
 | column name | data types | details |
 | ----------- | ---------- | ------- |
 | `id` | integer | not null, primary key |
-| `bookshelf_id` | integer | not null, foreign key, indexed |
+| `bookshelf_id` | integer | foreign key |
 | `title` | string | not null |
 | `year` | integer | not null |
 | `cover_url` | string | not null |
