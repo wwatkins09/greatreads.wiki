@@ -74,7 +74,6 @@
           book_id: 90,
           score: 5,
           body: "Loved it!",
-          comment_ids: [...]
       },
       24: {
           id: 24,
@@ -82,7 +81,6 @@
           book_id: 54,
           score: 1,
           body: "Hated it!",
-          comment_ids: [...]
       },
       55: {
           id: 55,
@@ -90,24 +88,8 @@
           book_id: 87,
           score: 4
           body: "Truly a great read.",
-          comment_ids: [...]
       }
     },
-    comments: {
-      106: 
-        id: 106,
-        author_id: 2,
-        review_id: 55,
-        body: "I agree!"
-      },
-      367:
-        id: 367,
-        author_id: 1,
-        review_id: 55,
-        body: "I disagree"
-      }
-    }
-  },
   ui: {
     loading: true/false
   },
