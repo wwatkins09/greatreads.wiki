@@ -10,31 +10,31 @@
 * `POST /api/users` - Sign up
 
 ### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /api/session` - Log in
+* `DELETE /api/session` - Log out
 
-`bookshelves`
+### `bookshelves`
 
-  * `GET /api/bookshelves/:id` - Returns a specific bookshelf
-  * `POST /api/bookshelves` - Creates a bookshelf
-  * `PATCH /api/bookshelves/:id` - Updates a bookshelf
-  * `DELETE /api/bookshelves/:id` - Removes a bookshelf
+* `GET /api/bookshelves/:id` - Returns a specific bookshelf
+* `POST /api/bookshelves` - Creates a bookshelf
+* `PATCH /api/bookshelves/:id` - Updates a bookshelf
+* `DELETE /api/bookshelves/:id` - Removes a bookshelf
 
-`books`
+### `books`
 
-  * `GET /api/books` - Returns all books
-  * `GET /api/books/:id` - Returns a specific books
+* `GET /api/books` - Returns all books
+* `GET /api/books/:id` - Returns a specific books
 
-`reviews`
+### `reviews`
 
-  * `POST /api/reviews` - Creates a review
-  * `PATCH /api/reviews/:id` - Updates a review
-  * `DELETE /api/reviews/:id` - Removes a review
+* `POST /api/reviews` - Creates a review
+* `PATCH /api/reviews/:id` - Updates a review
+* `DELETE /api/reviews/:id` - Removes a review
 
-`comments`
+### `comments`
 
-  * `POST /api/reviews/:id/comments` - Creates a comment
-  * `DELETE /api/comments/:id` - Removes a comment
+* `POST /api/reviews/:id/comments` - Creates a comment
+* `DELETE /api/comments/:id` - Removes a comment
 
 Frontend Routes:
 
