@@ -23,17 +23,13 @@ All other components are rendered inside of `MainPage`
 * Route: `/#/users/:userId`
 * Components: 
   * `BookshelfIndexContainer` + `BookshelfIndex`
-
-## Bookshelves
-* `BookshelfIndexContainer` + `BookshelfIndex`
-  * Route: `/#/bookshelves`
   * Components:
     * `BookshelfIndexItem`
-      * State: `users[:id]`, `bookshelves[:id]`, `books`
+
+## Bookshelves
 
 * `BookshelfShowContainer` + `BookshelfShow`
   * Route: `/#/bookshelves/:bookshelfId`
-  * State: `bookshelves[:id]`, `users[:id]`, `books`
 
 * `BookshelfFormContainer` + `BookshelfForm`
   * Route: `/#/bookshelves/new`
@@ -41,7 +37,6 @@ All other components are rendered inside of `MainPage`
 ## Books
 * `BookIndexContainer` + `BookIndex`
   * Route: `/#/books`
-  * State: `books`
   * Components:
     * `BookIndexItem`
 
@@ -50,11 +45,3 @@ All other components are rendered inside of `MainPage`
   * Components:
     * `ReviewIndexContainer` + `ReviewIndex`
     * `ReviewFormContainer`
-
-## BooksSearch
-* `BookSearchIndexContainer` + `BookSearchIndex`
-  * Route: `/#/`
-  * State: `ui`
-  * Components:
-    * `BookSearchIndexItem`
-    * State: none (made with separate ajax request)
