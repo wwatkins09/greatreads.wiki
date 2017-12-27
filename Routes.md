@@ -36,10 +36,10 @@
 * `POST /api/reviews/:id/comments` - Creates a comment
 * `DELETE /api/comments/:id` - Removes a comment
 
-Frontend Routes:
+## Frontend Routes:
 
-* /signup
-* /users/:userId - User profile/homepage
-* /users/:userId/bookshelves - User's bookshelves
-* /books - Book index
-* /books/:bookId - Book show page (with reviews)
+* `/signup`
+* `/users/:userId` - User profile/homepage
+* `/users/:userId/bookshelves` - User's bookshelves
+* `/books` - Book index
+* `/books/:bookId` - Book show page (with reviews)
