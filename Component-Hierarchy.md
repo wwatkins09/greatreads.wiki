@@ -23,8 +23,6 @@ All other components are rendered inside of `MainPage`
 * Route: `/#/users/:userId`
 * Components: 
   * `BookshelvesListContainer` + `BookshelvesList`
-  * Components:
-    * `BookshelvesListItem`
   * `BookshelfFormContainer` + `BookshelfForm`
 
 ## Bookshelves
