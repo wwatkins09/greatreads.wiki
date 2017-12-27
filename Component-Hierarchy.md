@@ -15,8 +15,8 @@
 
 All other components are rendered inside of `MainPage`
 
-## Session Form
-* `SessionFormContainer` + `SessionForm`
+## NewUser Form
+* `NewUserFormContainer` + `NewUserForm`
   * Route: `/#/signup`
   * State: `errors.login`
 
