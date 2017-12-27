@@ -46,15 +46,3 @@
 * `author_id` references `users`
 * `book_id` references `books`
 * index on `[:book_id, :author_id], unique: true`
-
-## `comments`
-
-| column name | data types | details |
-| ----------- | ---------- | ------- |
-| `id` | integer | not null, primary key |
-| `author_id` | integer | not null, foreign key, indexed |
-| `comment_id` | integer | not null, foreign key, indexed |
-| `body` | string | not null |
-
-* `author_id` references `users`
-* `comment_id` references `comments`
