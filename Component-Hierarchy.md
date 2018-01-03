@@ -22,7 +22,7 @@ All other components are rendered inside of `MainPage`
 * `UserShowContainer` + `UserShow`
 * Route: `/#/`
 * Components: 
-  * `BookshelvesListContainer` + `BookshelvesList`
+  * `BookshelvesIndexContainer` + `BookshelvesIndex`
   * `BookshelfFormContainer` + `BookshelfForm`
 
 ## Bookshelves
