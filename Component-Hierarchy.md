@@ -16,11 +16,11 @@ All other components are rendered inside of `MainPage`
 
 ## NewUser Form
 * `NewUserFormContainer` + `NewUserForm`
-  * Route: `/#/signup`
+  * Route: `/#/`
 
 ## Users
 * `UserShowContainer` + `UserShow`
-* Route: `/#/users/:userId`
+* Route: `/#/`
 * Components: 
   * `BookshelvesListContainer` + `BookshelvesList`
   * `BookshelfFormContainer` + `BookshelfForm`
