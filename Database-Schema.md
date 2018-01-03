@@ -25,13 +25,21 @@
 | column name | data types | details |
 | ----------- | ---------- | ------- |
 | `id` | integer | not null, primary key |
-| `bookshelf_id` | integer | foreign key |
 | `title` | string | not null |
 | `year` | integer | not null |
 | `cover_url` | string | not null |
 | `average_score` | float | not null |
 
+## `bookshelf_ownerships`
+
+| column name | data types | details |
+| ----------- | ---------- | ------- |
+| `id` | integer | not null, primary key |
+| `bookshelf_id` | integer | foreign key |
+| `book_id` | integer | not null, foreign key, indexed |
+
 * `bookshelf_id` references `bookshelves`
+* `book_id` references `books`
 
 ## `reviews`
 
