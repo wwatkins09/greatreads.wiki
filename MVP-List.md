@@ -5,14 +5,14 @@ Greatreads, a Goodreads clone, is a social cataloging application which allows u
 ### 1. New account creation, login, and guest/demo login
 ### 2. A production README
 ### 3. Hosting on Heroku
-### 4. Books
-* Users can view and review books
+### 4. Bookshelves
+* Users can create, view, and edit bookshelves
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Bookshelves
-* Users can create, view, and edit bookshelves
+### 5. Books
+* Users can view and review books
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
