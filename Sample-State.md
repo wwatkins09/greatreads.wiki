@@ -102,8 +102,7 @@
     commentForm: ["Comment body cannot be blank"]
   },
   session: {
-    id: 57,
-    username: "znHurston11"
+    currentUserId: 57
   }
 }
 ```
