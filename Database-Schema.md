@@ -35,7 +35,7 @@
 | column name | data types | details |
 | ----------- | ---------- | ------- |
 | `id` | integer | not null, primary key |
-| `bookshelf_id` | integer | foreign key |
+| `bookshelf_id` | integer | not null, foreign key, indexed |
 | `book_id` | integer | not null, foreign key, indexed |
 
 * `bookshelf_id` references `bookshelves`
