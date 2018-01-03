@@ -5,17 +5,20 @@
       1: {
         id: 1,
         username: "vWoolf25",
-        image_url: "..."
+        image_url: "...",
+        bookshelfIds: [23]
       },
       2: {
         id: 2,
         username: "wFaulkner63",
-        image_url: "..."
+        image_url: "...",
+        bookshelfIds: [27]
       },
       3: {
         id: 3,
         username: "znHurston11",
-        image_url: "..."
+        image_url: "...",
+        bookshelfIds: [32]
       }
     },
     bookshelves: {
