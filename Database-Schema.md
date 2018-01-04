@@ -19,6 +19,7 @@
 | `name` | string | not null |
 
 * `user_id` references `users`
+* index on `[:name, :user_id], unique: true`
 
 ## `books`
 
