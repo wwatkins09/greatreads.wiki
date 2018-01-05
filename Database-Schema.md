@@ -27,6 +27,7 @@
 | ----------- | ---------- | ------- |
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
+| `author` | string | not null |
 | `year` | integer | not null |
 | `cover_url` | string | not null |
 | `average_score` | float | not null |
