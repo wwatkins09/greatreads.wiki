@@ -16,7 +16,7 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key, |
 | `name` | string | not null |
-| `default_shelf` | boolean | default: `true` |
+| `default_shelf` | boolean | default: `false` |
 
 * `user_id` references `users`
 * index on `[:name, :user_id], unique: true`
