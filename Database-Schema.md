@@ -4,7 +4,6 @@
 ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `username` | string | not null, unique, indexed |
-| `img_url` | string | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed
 | `created_at` | datetime | not null
@@ -17,6 +16,7 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key, |
 | `name` | string | not null |
+| `default_shelf` | boolean | default: `true` |
 
 * `user_id` references `users`
 * index on `[:name, :user_id], unique: true`
@@ -29,8 +29,8 @@
 | `title` | string | not null |
 | `author` | string | not null |
 | `year` | integer | not null |
+| `description` | string | not null |
 | `cover_url` | string | not null |
-| `average_score` | float | not null |
 
 ## `bookshelf_ownerships`
 
@@ -48,11 +48,11 @@
 | column name | data types | details |
 | ----------- | ---------- | ------- |
 | `id` | integer | not null, primary key |
-| `author_id` | integer | not null, foreign key, indexed |
+| `user_id` | integer | not null, foreign key, indexed |
 | `book_id` | integer | not null, foreign key, indexed |
 | `score` | integer | not null |
-| `body` | string | not null |
+| `body` | string | default: `""` |
 
-* `author_id` references `users`
+* `user_id` references `users`
 * `book_id` references `books`
 * index on `[:book_id, :author_id], unique: true`
