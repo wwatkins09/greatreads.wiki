@@ -12,7 +12,8 @@
 * `NavBarContainer` + `NavBar`
   * Components:
     * `SearchBarContainer` + `SearchBar`
-    * `SignInFormContainer` + `SessionForm`
+    * `SignInFormContainer` + `SignInForm`
+    * `SignOutFormContainer` + `SignOutForm`
 
 ## Footer
 * `FooterContainer + Footer`
