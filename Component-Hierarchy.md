@@ -6,11 +6,16 @@
     * `NavBar`
     * `MainPage`
     * `Footer`
+    * `FullScreenModalContainer` + `FullScreenModal`
 
 ## NavBar
-* `NavBar`
+* `NavBarContainer` + `NavBar`
   * Components:
-    * `SessionFormContainer` + `SessionForm` 
+    * `SearchBarContainer` + `SearchBar`
+    * `SignInFormContainer` + `SessionForm`
+
+## Footer
+* `FooterContainer + Footer`
 
 All other components are rendered inside of `MainPage`
 
@@ -20,30 +25,28 @@ All other components are rendered inside of `MainPage`
 
 ## Users
 * `UserShowContainer` + `UserShow`
-* Route: `/#/`
+* Route: `/#/`, `/#/users/:userId`
 * Components: 
   * `BookshelvesIndexContainer` + `BookshelvesIndex`
-  * `BookshelfFormContainer` + `BookshelfForm`
 
 ## Bookshelves
 
 * `BookshelfShowContainer` + `BookshelfShow`
   * Route: `/#/bookshelves/:bookshelfId`
   * Components:
-    * `BooksListContainer`, `BooksList`
+    * `BookshelvesList`
+    * `BookIndexContainer`, `BookIndex`
     * Components:
-      * `BooksListItem`
+      * `BookIndexItem`
 
 ## Books
-* `BookIndexContainer` + `BookIndex`
+* `BookFullIndexContainer` + `BookFullIndex`
   * Route: `/#/books`
   * Components:
-    * `BookIndexItem`
+    * `BookFullIndexItem`
 
 * `BookShowContainer` + `BookShow`
   * Route: `/#/books/:bookId`
   * Components:
-    * `ReviewsListContainer` + `ReviewsList`
-    * Components:
-      * `ReviewsListItem`
-    * `ReviewFormContainer`
+    * `ReviewIndexContainer` + `ReviewIndex`
+    * `ReviewModalContainer` + `ReviewModal`
