@@ -5,101 +5,112 @@
       1: {
         id: 1,
         username: "vWoolf25",
-        image_url: "...",
-        bookshelfIds: [23]
+        bookshelfIds: [23],
+        reviewIds: []
       },
       2: {
         id: 2,
         username: "wFaulkner63",
-        image_url: "...",
-        bookshelfIds: [27]
+        bookshelfIds: [27],
+        reviewIds: [1]
       },
       3: {
         id: 3,
         username: "znHurston11",
-        image_url: "...",
-        bookshelfIds: [32]
+        bookshelfIds: [32],
+        reviewIds: [2, 3]
       }
     },
     bookshelves: {
       23: {
           id: 23,
-          user_id: 1,
+          userId: 1,
           name: "My library",
-          book_ids: [...]
+          bookIds: [...],
+          defaultShelf: false
           },
       27: {
           id: 27,
-          user_id: 2,
-          name: "To read",
-          book_ids: [...]
+          userId: 2,
+          name: "Want to Read",
+          bookIds: [...],
+          defaultShelf: true
           },
       32: {
           id: 32,
-          user_id: 3,
+          userId: 3,
           name: "Books I've written"
-          book_ids: [...]
+          bookIds: [...],
+          defaultShelf: false
           }
         },
     books: {
       54: {
           id: 54,
-          bookshelf_id: 23,
           title: "The Wasteland",
           year: 1922,
-          cover_url: "...",
-          average_score: 4.9,
+          description: "...",
+          coverUrl: "...",
           review_ids: [...]
           },
       87: {
           id: 87,
-          bookshelf_id: 27,
           title: "Kafka on the Shore",
           year: 2002,
-          cover_url: "...",
-          average_score: 3.5,
+          description: "...",
+          coverUrl: "...",
           review_ids: [...]
           },
       90: {
           id: 90,
-          bookshelf_id: 32,
           title: "Their Eyes Were Watching God",
           year: 1937,
-          cover_url: "...",
-          average_score: 4.8,
+          description: "..."
+          coverUrl: "...",
           review_ids: [...]
           }
+        },
+    bookshelfOwnerships:
+      1: {
+         id: 1,
+         bookshelfId: 23,
+         bookId: 54
+         }
         },
     reviews:
       16: {
           id: 16,
-          author_id: 1,
-          book_id: 90,
+          userId: 1,
+          bookId: 90,
           score: 5,
-          body: "Loved it!",
+          body: "Loved it!"
       },
       24: {
           id: 24,
-          author_id: 2,
-          book_id: 54,
+          userId: 2,
+          bookId: 54,
           score: 1,
-          body: "Hated it!",
+          body: "Hated it!"
       },
       55: {
           id: 55,
-          author_id: 3,
-          book_id: 87,
-          score: 4
-          body: "Truly a great read.",
+          authorId: 3,
+          bookId: 87,
+          score: 4,
+          body: ""
       }
     },
   ui: {
-    loading: true/false
+    fullScreenModal: false,
+    reviewModal: false,
+    searchBar: false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    reviewForm: ["Review body cannot be blank"],
-    commentForm: ["Comment body cannot be blank"]
+    bookshelf: [],
+    bookshelfOwnership: []
+    session: ["Incorrect username/password combination"],
+    review: [],
+    user: ["Invalid credentials"]
   },
   session: {
     currentUserId: 57
