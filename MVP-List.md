@@ -24,7 +24,7 @@ Greatreads, a Goodreads clone, is a social cataloging application which allows u
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Read Status (will read, have read, etc.)
-* Users can set and update read status of books (default = 'will read')
+* Users can set and update read status of books
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
